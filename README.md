@@ -1,3 +1,5 @@
+
+
 #Portfolilo
 ## A free wordpress portfolio theme
 
@@ -22,4 +24,4 @@ Download: [Here](https://github.com/Flipo/Portfolilo-Theme/zipball/master "Downl
 3. Click on "Upload" - Search for the downloaded .zip-File on your Computer and upload it.
 ![](https://dl.dropboxusercontent.com/u/7199293/Portfolilo/03.png)
 
-For further instructions read the documentation.pdf in the downloaded .zip-file.
+For further instructions read the documentation.pdf in the downloaded .zip-file. Theme options can be found under "Appearance" -> "Theme Options".
